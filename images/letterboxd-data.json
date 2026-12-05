@@ -4,7 +4,7 @@
   "years": [
     2026
   ],
-  "generatedAt": "2026-12-04T00:14:04.567Z",
+  "generatedAt": "2026-12-05T06:40:29.491Z",
   "meta": {
     "weekStart": "monday",
     "minYear": 2026,
@@ -16,8 +16,8 @@
     "maxCount": 2
   },
   "stats": {
-    "films": 78,
-    "daysActive": 73,
+    "films": 79,
+    "daysActive": 74,
     "streak": 4
   },
   "monthLabels": [
@@ -4356,10 +4356,17 @@
       "date": "2026-12-04",
       "week": 48,
       "weekday": 4,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 3.5,
+      "films": [
+        {
+          "title": "Meet the Parents",
+          "year": "2000",
+          "rating": 3.5,
+          "url": "https://letterboxd.com/heartymorales/film/meet-the-parents/"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/heartymorales/diary/films/for/2026/12/04/"
     },
@@ -5713,9 +5720,30 @@
         }
       ],
       "url": "https://letterboxd.com/heartymorales/diary/films/for/2026/11/18/"
+    },
+    {
+      "date": "2026-12-04",
+      "count": 1,
+      "ratingAvg": 3.5,
+      "films": [
+        {
+          "title": "Meet the Parents",
+          "year": "2000",
+          "rating": 3.5,
+          "url": "https://letterboxd.com/heartymorales/film/meet-the-parents/"
+        }
+      ],
+      "url": "https://letterboxd.com/heartymorales/diary/films/for/2026/12/04/"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-04",
+      "title": "Meet the Parents",
+      "year": "2000",
+      "rating": 3.5,
+      "url": "https://letterboxd.com/heartymorales/film/meet-the-parents/"
+    },
     {
       "date": "2026-11-18",
       "title": "Daddy Day Care",
@@ -5778,13 +5806,6 @@
       "year": "2007",
       "rating": 4,
       "url": "https://letterboxd.com/heartymorales/film/oceans-thirteen/"
-    },
-    {
-      "date": "2026-09-13",
-      "title": "Ocean's Twelve",
-      "year": "2004",
-      "rating": 3.5,
-      "url": "https://letterboxd.com/heartymorales/film/oceans-twelve/"
     }
   ]
 }
