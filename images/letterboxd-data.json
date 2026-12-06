@@ -4,7 +4,7 @@
   "years": [
     2026
   ],
-  "generatedAt": "2026-12-05T06:40:29.491Z",
+  "generatedAt": "2026-12-06T06:27:16.922Z",
   "meta": {
     "weekStart": "monday",
     "minYear": 2026,
@@ -16,8 +16,8 @@
     "maxCount": 2
   },
   "stats": {
-    "films": 79,
-    "daysActive": 74,
+    "films": 80,
+    "daysActive": 75,
     "streak": 4
   },
   "monthLabels": [
@@ -4374,10 +4374,17 @@
       "date": "2026-12-05",
       "week": 48,
       "weekday": 5,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 3,
+      "films": [
+        {
+          "title": "Little Fockers",
+          "year": "2010",
+          "rating": 3,
+          "url": "https://letterboxd.com/heartymorales/film/little-fockers/"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/heartymorales/diary/films/for/2026/12/05/"
     },
@@ -5734,9 +5741,30 @@
         }
       ],
       "url": "https://letterboxd.com/heartymorales/diary/films/for/2026/12/04/"
+    },
+    {
+      "date": "2026-12-05",
+      "count": 1,
+      "ratingAvg": 3,
+      "films": [
+        {
+          "title": "Little Fockers",
+          "year": "2010",
+          "rating": 3,
+          "url": "https://letterboxd.com/heartymorales/film/little-fockers/"
+        }
+      ],
+      "url": "https://letterboxd.com/heartymorales/diary/films/for/2026/12/05/"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-05",
+      "title": "Little Fockers",
+      "year": "2010",
+      "rating": 3,
+      "url": "https://letterboxd.com/heartymorales/film/little-fockers/"
+    },
     {
       "date": "2026-12-04",
       "title": "Meet the Parents",
@@ -5799,13 +5827,6 @@
       "year": "2009",
       "rating": 2.5,
       "url": "https://letterboxd.com/heartymorales/film/public-enemies-2009/"
-    },
-    {
-      "date": "2026-09-15",
-      "title": "Ocean's Thirteen",
-      "year": "2007",
-      "rating": 4,
-      "url": "https://letterboxd.com/heartymorales/film/oceans-thirteen/"
     }
   ]
 }
