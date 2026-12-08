@@ -4,7 +4,7 @@
   "years": [
     2026
   ],
-  "generatedAt": "2026-12-07T06:56:48.169Z",
+  "generatedAt": "2026-12-08T10:16:16.328Z",
   "meta": {
     "weekStart": "monday",
     "minYear": 2026,
@@ -16,8 +16,8 @@
     "maxCount": 2
   },
   "stats": {
-    "films": 80,
-    "daysActive": 75,
+    "films": 81,
+    "daysActive": 76,
     "streak": 4
   },
   "monthLabels": [
@@ -4403,10 +4403,17 @@
       "date": "2026-12-07",
       "week": 49,
       "weekday": 0,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 5,
+      "films": [
+        {
+          "title": "VisionQuest",
+          "year": "2026",
+          "rating": 5,
+          "url": "https://letterboxd.com/heartymorales/film/visionquest/"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/heartymorales/diary/films/for/2026/12/07/"
     },
@@ -5755,9 +5762,30 @@
         }
       ],
       "url": "https://letterboxd.com/heartymorales/diary/films/for/2026/12/05/"
+    },
+    {
+      "date": "2026-12-07",
+      "count": 1,
+      "ratingAvg": 5,
+      "films": [
+        {
+          "title": "VisionQuest",
+          "year": "2026",
+          "rating": 5,
+          "url": "https://letterboxd.com/heartymorales/film/visionquest/"
+        }
+      ],
+      "url": "https://letterboxd.com/heartymorales/diary/films/for/2026/12/07/"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-07",
+      "title": "VisionQuest",
+      "year": "2026",
+      "rating": 5,
+      "url": "https://letterboxd.com/heartymorales/film/visionquest/"
+    },
     {
       "date": "2026-12-05",
       "title": "Little Fockers",
@@ -5820,13 +5848,6 @@
       "year": "2023",
       "rating": 4,
       "url": "https://letterboxd.com/heartymorales/film/magazine-dreams/"
-    },
-    {
-      "date": "2026-09-18",
-      "title": "Public Enemies",
-      "year": "2009",
-      "rating": 2.5,
-      "url": "https://letterboxd.com/heartymorales/film/public-enemies-2009/"
     }
   ]
 }
