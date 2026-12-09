@@ -4,7 +4,7 @@
   "years": [
     2026
   ],
-  "generatedAt": "2026-12-08T10:16:16.328Z",
+  "generatedAt": "2026-12-09T10:16:09.075Z",
   "meta": {
     "weekStart": "monday",
     "minYear": 2026,
@@ -16,8 +16,8 @@
     "maxCount": 2
   },
   "stats": {
-    "films": 81,
-    "daysActive": 76,
+    "films": 82,
+    "daysActive": 77,
     "streak": 4
   },
   "monthLabels": [
@@ -4421,10 +4421,17 @@
       "date": "2026-12-08",
       "week": 49,
       "weekday": 1,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 3,
+      "films": [
+        {
+          "title": "Tower Heist",
+          "year": "2011",
+          "rating": 3,
+          "url": "https://letterboxd.com/heartymorales/film/tower-heist/"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/heartymorales/diary/films/for/2026/12/08/"
     },
@@ -5776,9 +5783,30 @@
         }
       ],
       "url": "https://letterboxd.com/heartymorales/diary/films/for/2026/12/07/"
+    },
+    {
+      "date": "2026-12-08",
+      "count": 1,
+      "ratingAvg": 3,
+      "films": [
+        {
+          "title": "Tower Heist",
+          "year": "2011",
+          "rating": 3,
+          "url": "https://letterboxd.com/heartymorales/film/tower-heist/"
+        }
+      ],
+      "url": "https://letterboxd.com/heartymorales/diary/films/for/2026/12/08/"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-08",
+      "title": "Tower Heist",
+      "year": "2011",
+      "rating": 3,
+      "url": "https://letterboxd.com/heartymorales/film/tower-heist/"
+    },
     {
       "date": "2026-12-07",
       "title": "VisionQuest",
@@ -5841,13 +5869,6 @@
       "year": "2018",
       "rating": 3,
       "url": "https://letterboxd.com/heartymorales/film/oceans-eight/"
-    },
-    {
-      "date": "2026-09-19",
-      "title": "Magazine Dreams",
-      "year": "2023",
-      "rating": 4,
-      "url": "https://letterboxd.com/heartymorales/film/magazine-dreams/"
     }
   ]
 }
