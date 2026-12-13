@@ -4,7 +4,7 @@
   "years": [
     2026
   ],
-  "generatedAt": "2026-12-12T14:03:24.897Z",
+  "generatedAt": "2026-12-13T12:15:50.407Z",
   "meta": {
     "weekStart": "monday",
     "minYear": 2026,
@@ -16,8 +16,8 @@
     "maxCount": 2
   },
   "stats": {
-    "films": 82,
-    "daysActive": 77,
+    "films": 83,
+    "daysActive": 78,
     "streak": 4
   },
   "monthLabels": [
@@ -4483,10 +4483,17 @@
       "date": "2026-12-13",
       "week": 49,
       "weekday": 6,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 3.5,
+      "films": [
+        {
+          "title": "Meet the Fockers",
+          "year": "2004",
+          "rating": 3.5,
+          "url": "https://letterboxd.com/heartymorales/film/meet-the-fockers/"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/heartymorales/diary/films/for/2026/12/13/"
     },
@@ -5797,9 +5804,30 @@
         }
       ],
       "url": "https://letterboxd.com/heartymorales/diary/films/for/2026/12/08/"
+    },
+    {
+      "date": "2026-12-13",
+      "count": 1,
+      "ratingAvg": 3.5,
+      "films": [
+        {
+          "title": "Meet the Fockers",
+          "year": "2004",
+          "rating": 3.5,
+          "url": "https://letterboxd.com/heartymorales/film/meet-the-fockers/"
+        }
+      ],
+      "url": "https://letterboxd.com/heartymorales/diary/films/for/2026/12/13/"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-13",
+      "title": "Meet the Fockers",
+      "year": "2004",
+      "rating": 3.5,
+      "url": "https://letterboxd.com/heartymorales/film/meet-the-fockers/"
+    },
     {
       "date": "2026-12-08",
       "title": "Tower Heist",
@@ -5862,13 +5890,6 @@
       "year": "2010",
       "rating": 2.5,
       "url": "https://letterboxd.com/heartymorales/film/due-date/"
-    },
-    {
-      "date": "2026-09-20",
-      "title": "Ocean's Eight",
-      "year": "2018",
-      "rating": 3,
-      "url": "https://letterboxd.com/heartymorales/film/oceans-eight/"
     }
   ]
 }
