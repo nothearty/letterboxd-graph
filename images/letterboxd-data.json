@@ -4,7 +4,7 @@
   "years": [
     2026
   ],
-  "generatedAt": "2026-12-15T18:52:41.488Z",
+  "generatedAt": "2026-12-16T11:20:20.050Z",
   "meta": {
     "weekStart": "monday",
     "minYear": 2026,
@@ -16,8 +16,8 @@
     "maxCount": 2
   },
   "stats": {
-    "films": 83,
-    "daysActive": 78,
+    "films": 84,
+    "daysActive": 79,
     "streak": 4
   },
   "monthLabels": [
@@ -4523,10 +4523,17 @@
       "date": "2026-12-16",
       "week": 50,
       "weekday": 2,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 4,
+      "films": [
+        {
+          "title": "Avengers: Doomsday",
+          "year": "2026",
+          "rating": 4,
+          "url": "https://letterboxd.com/heartymorales/film/avengers-doomsday/1/"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/heartymorales/diary/films/for/2026/12/16/"
     },
@@ -5818,9 +5825,30 @@
         }
       ],
       "url": "https://letterboxd.com/heartymorales/diary/films/for/2026/12/13/"
+    },
+    {
+      "date": "2026-12-16",
+      "count": 1,
+      "ratingAvg": 4,
+      "films": [
+        {
+          "title": "Avengers: Doomsday",
+          "year": "2026",
+          "rating": 4,
+          "url": "https://letterboxd.com/heartymorales/film/avengers-doomsday/1/"
+        }
+      ],
+      "url": "https://letterboxd.com/heartymorales/diary/films/for/2026/12/16/"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-16",
+      "title": "Avengers: Doomsday",
+      "year": "2026",
+      "rating": 4,
+      "url": "https://letterboxd.com/heartymorales/film/avengers-doomsday/1/"
+    },
     {
       "date": "2026-12-13",
       "title": "Meet the Fockers",
@@ -5883,13 +5911,6 @@
       "year": "2025",
       "rating": 1,
       "url": "https://letterboxd.com/heartymorales/film/novocaine-2025/"
-    },
-    {
-      "date": "2026-10-02",
-      "title": "Due Date",
-      "year": "2010",
-      "rating": 2.5,
-      "url": "https://letterboxd.com/heartymorales/film/due-date/"
     }
   ]
 }
