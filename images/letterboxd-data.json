@@ -4,7 +4,7 @@
   "years": [
     2026
   ],
-  "generatedAt": "2026-12-31T05:32:30.902Z",
+  "generatedAt": "2027-01-01T05:53:41.085Z",
   "meta": {
     "weekStart": "monday",
     "minYear": 2026,
@@ -16,8 +16,8 @@
     "maxCount": 2
   },
   "stats": {
-    "films": 84,
-    "daysActive": 79,
+    "films": 85,
+    "daysActive": 80,
     "streak": 4
   },
   "monthLabels": [
@@ -4695,10 +4695,17 @@
       "date": "2026-12-31",
       "week": 52,
       "weekday": 3,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 2.5,
+      "films": [
+        {
+          "title": "Dinner for Schmucks",
+          "year": "2010",
+          "rating": 2.5,
+          "url": "https://letterboxd.com/heartymorales/film/dinner-for-schmucks/"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/heartymorales/diary/films/for/2026/12/31/"
     }
@@ -5839,9 +5846,30 @@
         }
       ],
       "url": "https://letterboxd.com/heartymorales/diary/films/for/2026/12/16/"
+    },
+    {
+      "date": "2026-12-31",
+      "count": 1,
+      "ratingAvg": 2.5,
+      "films": [
+        {
+          "title": "Dinner for Schmucks",
+          "year": "2010",
+          "rating": 2.5,
+          "url": "https://letterboxd.com/heartymorales/film/dinner-for-schmucks/"
+        }
+      ],
+      "url": "https://letterboxd.com/heartymorales/diary/films/for/2026/12/31/"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-31",
+      "title": "Dinner for Schmucks",
+      "year": "2010",
+      "rating": 2.5,
+      "url": "https://letterboxd.com/heartymorales/film/dinner-for-schmucks/"
+    },
     {
       "date": "2026-12-16",
       "title": "Avengers: Doomsday",
@@ -5904,13 +5932,6 @@
       "year": "2010",
       "rating": 4,
       "url": "https://letterboxd.com/heartymorales/film/the-social-network/"
-    },
-    {
-      "date": "2026-10-03",
-      "title": "Novocaine",
-      "year": "2025",
-      "rating": 1,
-      "url": "https://letterboxd.com/heartymorales/film/novocaine-2025/"
     }
   ]
 }
